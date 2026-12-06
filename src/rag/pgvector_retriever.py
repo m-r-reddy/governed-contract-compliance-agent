@@ -260,6 +260,7 @@ class PgVectorHybridRetriever:
                     )
                     VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s::jsonb, %s::vector)
                     ON CONFLICT (tenant_id, chunk_id) DO UPDATE SET
+                        vendor_id = EXCLUDED.vendor_id,
                         department_acl = EXCLUDED.department_acl,
                         section_header = EXCLUDED.section_header,
                         clause_type = EXCLUDED.clause_type,
@@ -323,6 +324,7 @@ class PgVectorHybridRetriever:
                     )
                     VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s::jsonb, %s::vector)
                     ON CONFLICT (tenant_id, chunk_id) DO UPDATE SET
+                        vendor_id = EXCLUDED.vendor_id,
                         department_acl = EXCLUDED.department_acl,
                         section_header = EXCLUDED.section_header,
                         clause_type = EXCLUDED.clause_type,

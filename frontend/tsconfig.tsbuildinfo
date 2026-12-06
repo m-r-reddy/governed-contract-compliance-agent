@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/budgetsandvendors.tsx","./src/components/contractsvault.tsx","./src/components/homedashboard.tsx","./src/components/invoicereviewcard.tsx","./src/components/invoicesinbox.tsx","./src/utils/presentation.ts"],"version":"5.9.3"}
